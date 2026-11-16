@@ -11,4 +11,17 @@
 # Output of the go coverage tool, specifically when used with LiteIDE
 *.out
 
-main.go
+# Scratch main.go at the repo root (examples keep their own main.go)
+/main.go
+
+# Regenerable editor cache and hello-world example output
+/.vscode/ipch/
+/MyFirstBootloader.asm
+
+# Assembled boot sectors and multi-stage generated artifacts
+*.bin
+*.img
+*.ppm
+*_stage1.asm
+*_stage2.asm
+*_build.sh
